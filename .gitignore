@@ -1,0 +1,13 @@
+# 密钥（同花顺 iFinD API 密钥，切勿提交）
+key.md
+
+# 运行时产物
+data/
+__pycache__/
+*.pyc
+.screenshots/
+
+# 过程目录与个人求职材料
+2026-11-18/
+ok面试题库-AI产品经理.md
+PortScan-Agent-产品复盘-避坑清单与决策手册.md
